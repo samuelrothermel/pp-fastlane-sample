@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PayPal Fastlane Demo</title>
+  <link rel="stylesheet" href="<%= stylesheetPath %>" />
+</head>
+
+<body class="index-body">
+  <div class="hero">
+    <h1>PayPal Fastlane Demo</h1>
+    <p>Experience next-generation checkout with PayPal's Fastlane integration</p>
+  </div>
+
+  <div class="integration-grid">
+    <div class="integration-card">
+      <h2>Quick Start Integration</h2>
+      <p class="description">Pre-built template with minimal integration effort</p>
+      
+      <div class="pros-cons">
+        <div class="pros">
+          <h4>Advantages</h4>
+          <ul>
+            <li>PCI DSS compliant out-of-the-box</li>
+            <li>Minimal development time</li>
+            <li>Automatic UI rendering</li>
+            <li>Built-in card management</li>
+            <li>Secure payment handling</li>
+          </ul>
+        </div>
+        
+        <div class="cons">
+          <h4>Considerations</h4>
+          <ul>
+            <li>Less UI customization</li>
+            <li>Standard PayPal styling</li>
+            <li>Fixed form layout</li>
+          </ul>
+        </div>
+      </div>
+
+      <a href="/fastlane" class="btn">Try Quick Start</a>
+    </div>
+
+    <div class="integration-card">
+      <h2>Flexible Integration</h2>
+      <p class="description">Customizable UI with full control over the checkout experience</p>
+      
+      <div class="pros-cons">
+        <div class="pros">
+          <h4>Advantages</h4>
+          <ul>
+            <li>Complete UI customization</li>
+            <li>Custom form fields</li>
+            <li>Brand-consistent design</li>
+            <li>Advanced billing options</li>
+            <li>Tailored user experience</li>
+          </ul>
+        </div>
+        
+        <div class="cons">
+          <h4>Considerations</h4>
+          <ul>
+            <li>More development effort</li>
+            <li>Additional PCI considerations</li>
+            <li>Manual address handling</li>
+          </ul>
+        </div>
+      </div>
+
+      <a href="/fastlane-flexible" class="btn secondary">Try Flexible</a>
+    </div>
+  </div>
+
+  <div class="footer-info">
+    <h3>Integration Details</h3>
+    <p><strong>Quick Start:</strong> Automatically renders selected cards, "change card" links, guest card fields, and billing address collection.</p>
+    <p><strong>Flexible:</strong> Requires custom rendering for Fastlane members with/without cards and guest payers with manual billing address handling.</p>
+  </div>
+</body>
+
+</html>
